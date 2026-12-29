@@ -1,8 +1,18 @@
 services:
   hatgpt:
-    build: .
-    ports:
-      - "${PORT:-3000}:3000"
+    image: ghcr.io/matthiaslubbertsen/hatgpt:latest
     env_file:
       - .env
     restart: unless-stopped
+    networks: [proxy]
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: proxy
+      traefik.http.services.hatgpt.loadbalancer.server.port: "3000"
+      traefik.http.routers.hatgpt.rule: Host(`hatgpt.matthiaz.dev`)
+      traefik.http.routers.hatgpt.entrypoints: web
+      traefik.http.routers.hatgpt.service: hatgpt
+
+networks:
+  proxy:
+    external: true
