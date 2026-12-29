@@ -2,9 +2,15 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [{ "type": "host", "value": "hatgpt.vercel.app" }],
-      "destination": "https://hatgpt.matthiaz.dev/:path*",
+      "destination": "https://hatgpt.matthiaz.dev/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [{ "type": "host", "value": "hatgpt.vercel.app" }],
+      "destination": "https://hatgpt.matthiaz.dev/:path+",
       "permanent": true
     }
   ]
