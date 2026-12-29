@@ -5,7 +5,7 @@
 ![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhackatime-project-stats.matthiaslubbertsen.workers.dev%2F%3FuserID%3DU0A55A4B21K%26projects%3DHatGPT%2CAI-Interface&query=total_hms&style=for-the-badge&label=Hackatime&color=ffd000)
 
 ## whats this?
-a chatgpt.com ui clone! ![yay](https://wsrv.nl/?url=https://emoji.slack-edge.com/T09V59WQY1E/yay/47296c029c8ee253.gif&w=16&h=16) free using [HackAI](https://ai.hackclub.com), open source and idk what more
+a chatgpt.com ui clone! ![yay](https://wsrv.nl/?url=https://emoji.slack-edge.com/T09V59WQY1E/yay/47296c029c8ee253.gif&w=16&h=16) free using [Hack Club AI](https://ai.hackclub.com), open source and idk what more
 
 ## features
 * usable without key
@@ -23,7 +23,7 @@ a chatgpt.com ui clone! ![yay](https://wsrv.nl/?url=https://emoji.slack-edge.com
 ## getting started
 
 ### easiest way
-use the hosted version by me! [hatgpt.vercel.app](https://hatgpt.vercel.app/)
+use the hosted version by me! [hatgpt.matthiaz.dev](https://hatgpt.matthiaz.dev/)
 
 ### self host easy way
 deploy to vercel!
@@ -33,7 +33,7 @@ deploy to vercel!
 ### run locally
 1. clone the repo (duh)
 2. install with `npm install`
-3. `cp .env.example .env` and add your [HackAI](https://ai.hackclub.com/keys) token as `PUBLIC_API_KEY` (for public usage)
+3. `cp .env.example .env` and add your [Hack Club AI](https://ai.hackclub.com/keys) token as `PUBLIC_API_KEY` (for public usage)
 4. run the app with `npm start`
 5. open `http://localhost:3000` and start chatting
 
